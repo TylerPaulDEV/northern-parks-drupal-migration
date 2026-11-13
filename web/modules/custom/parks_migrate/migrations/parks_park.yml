@@ -1,0 +1,80 @@
+id: parks_park
+label: 'Parks'
+migration_tags:
+  - Parks
+source:
+  plugin: d7_node
+  node_type: park
+process:
+  nid: nid
+  type:
+    plugin: default_value
+    default_value: park
+  langcode:
+    plugin: default_value
+    default_value: en
+  title:
+    plugin: callback
+    callable: trim
+    source: title
+  uid:
+    plugin: default_value
+    default_value: 1
+  status: status
+  promote: promote
+  sticky: sticky
+  created: created
+  changed: changed
+  # D7 text format machine names differ from D11 standard profile formats.
+  body:
+    plugin: sub_process
+    source: body
+    process:
+      value: value
+      summary: summary
+      format:
+        plugin: static_map
+        source: format
+        map:
+          filtered_html: basic_html
+          full_html: full_html
+          plain_text: plain_text
+        default_value: basic_html
+  field_region:
+    plugin: sub_process
+    source: field_region
+    process:
+      target_id:
+        plugin: migration_lookup
+        migration: parks_region_terms
+        source: tid
+        no_stub: true
+  # Legacy data issue: day-use parks have no campsite count. Empty stays empty.
+  field_campsites:
+    plugin: sub_process
+    source: field_campsites
+    process:
+      value: value
+  field_season:
+    plugin: sub_process
+    source: field_season
+    process:
+      value: value
+  field_brochure:
+    plugin: sub_process
+    source: field_brochure
+    process:
+      target_id:
+        plugin: migration_lookup
+        migration: parks_files
+        source: fid
+        no_stub: true
+      display: display
+      description: description
+destination:
+  plugin: entity:node
+  default_bundle: park
+migration_dependencies:
+  required: 
+    - parks_region_terms
+    - parks_files

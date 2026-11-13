@@ -1,0 +1,24 @@
+uuid: cb9c7c12-4c60-47af-b5b6-7d733f98fb3a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.park
+  module:
+    - text
+id: node.park.body
+field_name: body
+entity_type: node
+bundle: park
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

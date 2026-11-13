@@ -1,0 +1,11 @@
+uuid: f2a81753-03b9-4c71-8e3a-1180cf5a774b
+langcode: en
+status: true
+dependencies: {  }
+name: Park
+type: park
+description: 'A territorial park or campground.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

@@ -1,0 +1,11 @@
+uuid: 521d30bc-112e-4e76-867c-5dba380f2757
+langcode: en
+status: true
+dependencies: {  }
+name: 'Park notice'
+type: park_notice
+description: 'Closures, advisories and news for park visitors.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

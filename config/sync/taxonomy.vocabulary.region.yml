@@ -1,0 +1,9 @@
+uuid: 8f888b90-7eb3-489c-9136-e4fea004c6ff
+langcode: en
+status: true
+dependencies: {  }
+name: Region
+vid: region
+description: 'Administrative regions used to group parks.'
+weight: 0
+new_revision: false

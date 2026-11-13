@@ -1,0 +1,23 @@
+uuid: 8b06a136-4d99-4ea4-a238-bf94b64c9b5c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_campsites
+    - node.type.park
+id: node.park.field_campsites
+field_name: field_campsites
+entity_type: node
+bundle: park
+label: Campsites
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  min: 0
+  max: null
+  prefix: ''
+  suffix: ''
+field_type: integer

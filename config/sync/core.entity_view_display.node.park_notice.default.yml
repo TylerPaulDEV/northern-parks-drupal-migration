@@ -1,0 +1,46 @@
+uuid: 3b0941b7-8456-48bf-9314-8b6ab2238f35
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.park_notice.body
+    - field.field.node.park_notice.field_notice_type
+    - field.field.node.park_notice.field_region
+    - node.type.park_notice
+  module:
+    - options
+    - text
+    - user
+id: node.park_notice.default
+targetEntityType: node
+bundle: park_notice
+mode: default
+content:
+  body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+  field_notice_type:
+    type: list_default
+    label: inline
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_region:
+    type: entity_reference_label
+    label: inline
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

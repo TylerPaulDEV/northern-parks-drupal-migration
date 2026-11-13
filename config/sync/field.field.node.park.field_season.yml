@@ -1,0 +1,19 @@
+uuid: f78b1b56-e2a3-48d9-8731-114f7910c36e
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_season
+    - node.type.park
+id: node.park.field_season
+field_name: field_season
+entity_type: node
+bundle: park
+label: Season
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

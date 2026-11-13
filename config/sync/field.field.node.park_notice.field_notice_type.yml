@@ -1,0 +1,21 @@
+uuid: 173dc4f4-03c7-403c-8e5e-4095f0bace27
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_notice_type
+    - node.type.park_notice
+  module:
+    - options
+id: node.park_notice.field_notice_type
+field_name: field_notice_type
+entity_type: node
+bundle: park_notice
+label: 'Notice type'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

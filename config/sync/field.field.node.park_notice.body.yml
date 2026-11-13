@@ -1,0 +1,24 @@
+uuid: cfb9e475-3bcf-4e78-ac7b-bc961a3f3835
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.body
+    - node.type.park_notice
+  module:
+    - text
+id: node.park_notice.body
+field_name: body
+entity_type: node
+bundle: park_notice
+label: Body
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  display_summary: true
+  required_summary: false
+  allowed_formats: {  }
+field_type: text_with_summary

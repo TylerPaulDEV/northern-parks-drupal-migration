@@ -1,0 +1,25 @@
+id: parks_region_terms
+label: 'Regions (taxonomy terms)'
+migration_tags:
+  - Parks
+source:
+  plugin: d7_taxonomy_term
+  bundle: region
+process:
+  tid: tid
+  vid:
+    plugin: default_value
+    default_value: region
+  # Legacy data issue: some D7 term names carry stray whitespace.
+  name:
+    plugin: callback
+    callable: trim
+    source: name
+  description/value: description
+  description/format:
+    plugin: default_value
+    default_value: basic_html
+  weight: weight
+destination:
+  plugin: entity:taxonomy_term
+migration_dependencies: {}

@@ -1,0 +1,27 @@
+uuid: cbd19c06-256e-4c0c-9469-cac3f27881b8
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_brochure
+    - node.type.park
+  module:
+    - file
+id: node.park.field_brochure
+field_name: field_brochure
+entity_type: node
+bundle: park
+label: Brochure
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:file'
+  handler_settings: {  }
+  file_directory: brochures
+  file_extensions: pdf
+  max_filesize: ''
+  description_field: true
+field_type: file
