@@ -1,0 +1,36 @@
+id: parks_files
+label: 'Managed files (brochures)'
+migration_tags:
+  - Parks
+source:
+  plugin: d7_file
+  scheme: public
+  constants:
+    # The D7 files directory is copied into the D11 project at
+    # legacy/sites/default/files before the migration runs.
+    source_base_path: /var/www/html/legacy
+process:
+  fid: fid
+  filename: filename
+  source_full_path:
+    plugin: concat
+    delimiter: /
+    source:
+      - constants/source_base_path
+      - filepath
+  uri:
+    plugin: file_copy
+    file_exists: replace
+    source:
+      - '@source_full_path'
+      - uri
+  filemime: filemime
+  status: status
+  created: timestamp
+  changed: timestamp
+  uid:
+    plugin: default_value
+    default_value: 1
+destination:
+  plugin: entity:file
+migration_dependencies: {}

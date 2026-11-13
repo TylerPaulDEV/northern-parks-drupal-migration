@@ -30,6 +30,9 @@ if (!Vocabulary::load('region')) {
 }
 
 $types = [
+  // Basic page ships with the standard profile, but needs a body field here
+  // because the profile did not leave a shared body storage on this install.
+  'page' => ['Basic page', 'Static pages such as About and visitor guidelines.'],
   'park' => ['Park', 'A territorial park or campground.'],
   'park_notice' => ['Park notice', 'Closures, advisories and news for park visitors.'],
 ];

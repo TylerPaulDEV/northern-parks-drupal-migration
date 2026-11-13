@@ -1,0 +1,30 @@
+id: parks_url_alias
+label: 'URL aliases'
+migration_tags:
+  - Parks
+source:
+  plugin: d7_url_alias
+  constants:
+    slash: /
+process:
+  # Node IDs are preserved, so D7 "node/12" maps to D11 "/node/12".
+  path:
+    plugin: concat
+    source:
+      - constants/slash
+      - source
+  alias:
+    plugin: concat
+    source:
+      - constants/slash
+      - alias
+  langcode:
+    plugin: default_value
+    default_value: und
+destination:
+  plugin: entity:path_alias
+migration_dependencies:
+  required:
+    - parks_page
+    - parks_park
+    - parks_notice

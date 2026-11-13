@@ -1,0 +1,47 @@
+id: parks_page
+label: 'Basic pages'
+migration_tags:
+  - Parks
+source:
+  plugin: d7_node
+  node_type: page
+process:
+  nid: nid
+  type:
+    plugin: default_value
+    default_value: page
+  langcode:
+    plugin: default_value
+    default_value: en
+  title:
+    plugin: callback
+    callable: trim
+    source: title
+  uid:
+    plugin: default_value
+    default_value: 1
+  status: status
+  promote: promote
+  sticky: sticky
+  created: created
+  changed: changed
+  # D7 text format machine names differ from D11 standard profile formats.
+  body:
+    plugin: sub_process
+    source: body
+    process:
+      value: value
+      summary: summary
+      format:
+        plugin: static_map
+        source: format
+        map:
+          filtered_html: basic_html
+          full_html: full_html
+          plain_text: plain_text
+        default_value: basic_html
+destination:
+  plugin: entity:node
+  default_bundle: page
+migration_dependencies:
+  required: []

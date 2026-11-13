@@ -1,0 +1,11 @@
+uuid: 2df99ab6-025c-488c-9d9e-7f731bdaad57
+langcode: en
+status: true
+dependencies: {  }
+name: 'Basic page'
+type: page
+description: 'Static pages such as About and visitor guidelines.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

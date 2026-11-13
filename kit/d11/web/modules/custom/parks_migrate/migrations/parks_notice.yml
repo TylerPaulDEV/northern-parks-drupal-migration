@@ -1,0 +1,62 @@
+id: parks_notice
+label: 'Park notices'
+migration_tags:
+  - Parks
+source:
+  plugin: d7_node
+  node_type: park_notice
+process:
+  nid: nid
+  type:
+    plugin: default_value
+    default_value: park_notice
+  langcode:
+    plugin: default_value
+    default_value: en
+  title:
+    plugin: callback
+    callable: trim
+    source: title
+  uid:
+    plugin: default_value
+    default_value: 1
+  status: status
+  promote: promote
+  sticky: sticky
+  created: created
+  changed: changed
+  # D7 text format machine names differ from D11 standard profile formats.
+  body:
+    plugin: sub_process
+    source: body
+    process:
+      value: value
+      summary: summary
+      format:
+        plugin: static_map
+        source: format
+        map:
+          filtered_html: basic_html
+          full_html: full_html
+          plain_text: plain_text
+        default_value: basic_html
+  field_region:
+    plugin: sub_process
+    source: field_region
+    process:
+      target_id:
+        plugin: migration_lookup
+        migration: parks_region_terms
+        source: tid
+        no_stub: true
+  field_notice_type:
+    plugin: sub_process
+    source: field_notice_type
+    process:
+      value: value
+destination:
+  plugin: entity:node
+  default_bundle: park_notice
+migration_dependencies:
+  required: 
+    - parks_region_terms

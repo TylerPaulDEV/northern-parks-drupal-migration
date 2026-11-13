@@ -25,6 +25,10 @@ Node, term and file IDs are preserved, so existing links and aliases keep workin
 - **Migrations:** YAML definitions in `web/modules/custom/parks_migrate/migrations`, using core Drupal 7 source plugins (`d7_node`, `d7_taxonomy_term`, `d7_file`, `d7_url_alias`) and process plugins (`sub_process`, `migration_lookup`, `static_map`, `file_copy`, `callback`).
 - **Tooling:** DDEV, Composer, Drush, Git.
 
+## Result
+
+36 of 36 source records migrated with 0 failures. Node, unpublished, term, file and alias counts match the Drupal 7 source exactly. See the [case study](docs/CASE-STUDY.md).
+
 ## Run it
 
 Requires DDEV. From a folder containing this kit:
@@ -50,6 +54,7 @@ $databases['migrate']['default'] = [
 
 ## Documentation
 
+- [Case study](docs/CASE-STUDY.md): the problem, approach, verification results and what went wrong
 - [Runbook](docs/RUNBOOK.md): release steps, verification and rollback
 - [Field mapping](docs/FIELD-MAPPING.md): every Drupal 7 field and where it lands
 - [Known issues](docs/KNOWN-ISSUES.md): legacy data problems and how the migration handles them
