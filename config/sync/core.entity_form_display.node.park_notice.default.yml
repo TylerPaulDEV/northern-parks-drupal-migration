@@ -9,7 +9,7 @@ dependencies:
     - node.type.park_notice
   module:
     - path
-    - text
+    - text_with_summary
 id: node.park_notice.default
 targetEntityType: node
 bundle: park_notice

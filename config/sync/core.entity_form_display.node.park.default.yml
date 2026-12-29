@@ -12,7 +12,7 @@ dependencies:
   module:
     - file
     - path
-    - text
+    - text_with_summary
 id: node.park.default
 targetEntityType: node
 bundle: park
