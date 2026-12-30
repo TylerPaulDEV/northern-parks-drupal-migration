@@ -1,0 +1,56 @@
+uuid: 092b90e8-85d2-43c1-8821-bf52905b92fb
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.trail.field_last_checked
+    - field.field.node.trail.field_park
+    - field.field.node.trail.field_safety_notes
+    - field.field.node.trail.field_status
+    - node.type.trail
+  module:
+    - datetime
+    - user
+id: node.trail.default
+targetEntityType: node
+bundle: trail
+mode: default
+content:
+  field_last_checked:
+    type: datetime_default
+    label: above
+    settings:
+      timezone_override: ''
+      format_type: medium
+    third_party_settings: {  }
+    weight: 104
+    region: content
+  field_park:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 102
+    region: content
+  field_safety_notes:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 103
+    region: content
+  field_status:
+    type: entity_reference_label
+    label: above
+    settings:
+      link: true
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden: {  }

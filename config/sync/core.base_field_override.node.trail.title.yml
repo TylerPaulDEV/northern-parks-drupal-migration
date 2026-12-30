@@ -1,0 +1,18 @@
+uuid: d453f7ec-502a-41ac-98ca-4a042ce181ec
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.trail
+id: node.trail.title
+field_name: title
+entity_type: node
+bundle: trail
+label: 'Trail name'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

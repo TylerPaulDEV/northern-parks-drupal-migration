@@ -1,0 +1,19 @@
+uuid: bd322dff-535d-4e23-80e9-aa117c1d3b17
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+id: node.field_safety_notes
+field_name: field_safety_notes
+entity_type: node
+type: string_long
+settings:
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

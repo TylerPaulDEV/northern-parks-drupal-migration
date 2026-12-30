@@ -1,0 +1,19 @@
+uuid: 37d0c475-a160-4a5f-bfbd-635e52c5618a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_safety_notes
+    - node.type.trail
+id: node.trail.field_safety_notes
+field_name: field_safety_notes
+entity_type: node
+bundle: trail
+label: 'Safety notes'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

@@ -1,0 +1,21 @@
+uuid: cdbfb4ed-efb2-42d4-ac93-800c06b1d74d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_last_checked
+    - node.type.trail
+  module:
+    - datetime
+id: node.trail.field_last_checked
+field_name: field_last_checked
+entity_type: node
+bundle: trail
+label: 'Last checked'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: datetime

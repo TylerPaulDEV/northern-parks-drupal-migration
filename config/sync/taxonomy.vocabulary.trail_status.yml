@@ -1,0 +1,9 @@
+uuid: e9870d4a-ad28-4573-bda6-d264166730df
+langcode: en
+status: true
+dependencies: {  }
+name: 'Trail Status'
+vid: trail_status
+description: null
+weight: 0
+new_revision: false
